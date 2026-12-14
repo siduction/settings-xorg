@@ -1,5 +1,5 @@
 [Default Applications]
-application/pdf=org.gnome.Evince.desktop
+application/pdf=atril.desktop
 
 [Added Associations]
-application/pdf=org.gnome.Evince.desktop
+application/pdf=atril.desktop
