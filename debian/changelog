@@ -1,6 +1,6 @@
-big-crime-xorg-settings (2026.1-14.1) UNRELEASED; urgency=medium
+big-crime-xorg-settings (2026.1-14.1) unstable; urgency=medium
 
-  * introduce atril as pdf viewer
+  * introduce atril as pdf viewer 
 
  -- Hendrik Lehmbruch <hendrikL@siduction.org>  Mon, 14 Dec 2026 20:52:49 +0100
 
