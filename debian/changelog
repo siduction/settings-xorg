@@ -1,8 +1,12 @@
-big-crime-xorg-settings (2026.1-14) UNRELEASED; urgency=medium
+big-crime-xorg-settings (2026.1-14) unstable; urgency=medium
 
+  [ Axel Konrad ]
   * Config for termit
 
- -- Axel Konrad <axel.konrad@mailbox.org>  Sat, 17 Oct 2026 19:39:18 +0200
+  [ Torsten Wohlfarth ]
+  * packaging
+
+ -- Torsten Wohlfarth <towo@siduction.org>  Sun, 18 Oct 2026 10:35:15 +0200
 
 big-crime-xorg-settings (2026.1-13) unstable; urgency=medium
 
