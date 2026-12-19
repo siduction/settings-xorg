@@ -1,8 +1,9 @@
-big-crime-xorg-settings (2026.1-14.1) unstable; urgency=medium
+big-crime-xorg-settings (2026.1-15) unstable; urgency=medium
 
+  [ Hendrik Lehmbruch ]
   * introduce atril as pdf viewer 
 
- -- Hendrik Lehmbruch <hendrikL@siduction.org>  Mon, 14 Dec 2026 20:52:49 +0100
+ -- Torsten Wohlfarth <towo@siduction.org>  Sat, 19 Dec 2026 14:20:10 +0100
 
 big-crime-xorg-settings (2026.1-14) unstable; urgency=medium
 
